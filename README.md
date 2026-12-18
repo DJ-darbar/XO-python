@@ -23,7 +23,7 @@ pip install colorama
 
 ```bash
 git clone https://github.com/DJ-darbar/xo-python.git
-cd xo-python
+cd XO-python
 pip install colorama
 ```
 
